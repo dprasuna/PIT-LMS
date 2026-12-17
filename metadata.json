@@ -1,0 +1,6 @@
+{
+  "name": "Panda Institute of Technology (PIT) LMS",
+  "description": "Mobile-first, PWA-ready Learning Management System for Panda Institute of Technology (PIT).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
